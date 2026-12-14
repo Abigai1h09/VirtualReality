@@ -3,7 +3,7 @@ let scene, mechs = [ ], mechTemplate;
 
 window.addEventListener("DOMContentLoaded",function() {
   scene = document.querySelector("a-scene"); 
-  mechTemplate = document.querySelector("#mechTemplate");
+  mechTemplate = document.querySelector("#mech-1");
 
   for(let x = -10; x < 10; x += 2){
     for(let z = -10; z < 10; z += 2){
@@ -17,7 +17,7 @@ window.addEventListener("DOMContentLoaded",function() {
 
 function loop(){
   for(let m of mechs){
-    m.launch();
+    m.move();
   }
   window.requestAnimationFrame( loop );
 }
